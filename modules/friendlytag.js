@@ -1004,7 +1004,11 @@ Twinkle.tag.redirectList = {
 					{
 						name: 'altLangInfo',
 						type: 'div',
-						label: $.parseHTML('<p>Untuk daftar kode bahasa, lihat <a href="/wiki/Wp:Template_messages/Redirect_language_codes">Wikipedia:Indeks templat/Kode pengalihan bahasa</a></p>')
+						label: $('<p>').append(
+							'Untuk daftar kode bahasa, lihat ',
+							$('<a>').attr('href', '/wiki/Wp:Template_messages/Redirect_language_codes')
+							.text('Wikipedia:Indeks templat/Kode pengalihan bahasa')
+						)[0]
 					}
 				]
 			},

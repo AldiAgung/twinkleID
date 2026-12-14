@@ -1,10 +1,8 @@
-# Twinkle
+<img width="100" height="100" alt="Twinkle logo" src="https://upload.wikimedia.org/wikipedia/commons/4/47/Twinkle_logo.svg" align="right"/>
 
-![Lint](https://github.com/wikimedia-gadgets/twinkle/workflows/Linter/badge.svg)
+# Twinkle ![Linter](https://github.com/wikimedia-gadgets/twinkle/workflows/Linter/badge.svg)
 
 Catatan: Ini adalah fork dari [AzaToth's Twinkle](https://github.com/azatoth/twinkle/), dan salinan dari [Twinkle rekan kontributor](https://github.com/kenrick95/twinkle-idwiki) untuk penggunaan Wikipedia Indonesia.
-
------
 
 Twinkle adalah sebuah aplikasi JavaScript yang memberikan pengguna Wiki sebuah cara cepat melakukan tugas umum, seperti menominasi halaman dan membersihkan vandalisme.
 
