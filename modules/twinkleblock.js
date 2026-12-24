@@ -1816,7 +1816,7 @@ Twinkle.block.callback.preview = function twinkleblockcallbackPreview(form) {
 		dstopic: form.dstopic.value,
 		partial: $(form).find('[name=actiontype][value=partial]').is(':checked'),
 		pagerestrictions: $(form.pagerestrictions).val() || [],
-		namespacerestrictions: $(form.namespacerestrictions).val() || [],
+		noemail: (form.noemail ? form.noemail.checked : false) || (form.noemail_template ? form.noemail_template.checked : false),
 		noemail: form.noemail.checked || (form.noemail_template ? form.noemail_template.checked : false),
 		nocreate: form.nocreate.checked || (form.nocreate_template ? form.nocreate_template.checked : false),
 		area: form.area.value
